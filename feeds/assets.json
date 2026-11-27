@@ -1,0 +1,26 @@
+[
+  {
+    "at": 17,
+    "seen": 17,
+    "kind": "post",
+    "record": {
+      "order": "po-7",
+      "receipt_revision": "r1",
+      "request": "acc-1",
+      "state": "received"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 24,
+    "seen": 34,
+    "kind": "post",
+    "record": {
+      "order": "po-7",
+      "receipt_revision": "r1",
+      "request": "acc-1",
+      "state": "entered"
+    },
+    "cursor": 2
+  }
+]

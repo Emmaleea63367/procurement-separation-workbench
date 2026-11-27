@@ -1,0 +1,70 @@
+[
+  {
+    "at": 5,
+    "seen": 5,
+    "kind": "purchase",
+    "record": {
+      "order": "po-7",
+      "by": [
+        "source-a",
+        "u-1"
+      ],
+      "scope": {
+        "institution": "source-a",
+        "fund": "beam",
+        "category": "sensor"
+      }
+    },
+    "cursor": 1
+  },
+  {
+    "at": 8,
+    "seen": 8,
+    "kind": "delivery",
+    "record": {
+      "order": "po-7",
+      "receipt_revision": "r1",
+      "serial": "optic-23"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 10,
+    "seen": 10,
+    "kind": "inspection",
+    "record": {
+      "order": "po-7",
+      "receipt_revision": "r1",
+      "by": [
+        "source-b",
+        "u-1"
+      ]
+    },
+    "cursor": 3
+  },
+  {
+    "at": 27,
+    "seen": 27,
+    "kind": "delivery",
+    "record": {
+      "order": "po-7",
+      "receipt_revision": "r2",
+      "serial": "optic-28"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 35,
+    "seen": 35,
+    "kind": "inspection",
+    "record": {
+      "order": "po-7",
+      "receipt_revision": "r2",
+      "by": [
+        "source-a",
+        "u-5"
+      ]
+    },
+    "cursor": 5
+  }
+]

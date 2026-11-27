@@ -1,0 +1,115 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "role",
+    "record": {
+      "institution": "source-a",
+      "login": "u-1",
+      "person": "p-1",
+      "role": "requester",
+      "scope": {
+        "institution": "source-a",
+        "fund": "beam",
+        "category": "sensor"
+      }
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "role",
+    "record": {
+      "institution": "source-b",
+      "login": "u-1",
+      "person": "p-9",
+      "role": "inspector",
+      "training": "asset-A",
+      "scope": {
+        "institution": "source-a",
+        "fund": "beam",
+        "category": "sensor"
+      }
+    },
+    "cursor": 2
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "role",
+    "record": {
+      "institution": "source-a",
+      "login": "u-5",
+      "person": "p-5",
+      "role": "inspector",
+      "training": "asset-A",
+      "scope": {
+        "institution": "source-a",
+        "fund": "beam",
+        "category": "sensor"
+      }
+    },
+    "cursor": 3
+  },
+  {
+    "at": 3,
+    "seen": 3,
+    "kind": "training",
+    "record": {
+      "person": "p-9",
+      "name": "asset-A",
+      "valid_until": 38
+    },
+    "cursor": 4
+  },
+  {
+    "at": 4,
+    "seen": 4,
+    "kind": "training",
+    "record": {
+      "person": "p-5",
+      "name": "asset-A",
+      "valid_until": 60
+    },
+    "cursor": 5
+  },
+  {
+    "at": 12,
+    "seen": 12,
+    "kind": "authorization-change",
+    "record": {
+      "institution": "source-b",
+      "login": "u-1",
+      "requested_scope": {
+        "institution": "source-a",
+        "fund": "beam",
+        "category": "sensor"
+      }
+    },
+    "cursor": 6
+  },
+  {
+    "at": 26,
+    "seen": 26,
+    "kind": "attribution-correction",
+    "record": {
+      "institution": "source-b",
+      "login": "u-1",
+      "person": "p-1",
+      "effective": 0
+    },
+    "cursor": 7
+  },
+  {
+    "at": 31,
+    "seen": 31,
+    "kind": "training",
+    "record": {
+      "person": "p-1",
+      "name": "asset-A",
+      "valid_until": 70
+    },
+    "cursor": 8
+  }
+]
